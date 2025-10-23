@@ -3,7 +3,7 @@
 Projet Unreal Engine 5.4 illustrant un générateur de donjon procédural basé sur Wave Function Collapse (WFC). Le template third person sert de base jouable tandis qu’un ensemble de tuiles C++/Blueprints instancie la géométrie du donjon à l’exécution.
 
 ## Pré-requis
-- Unreal Engine 5.4 (chemin par défaut `D:\Epic Games\UE_5.4` utilisé lors du développement).
+- Unreal Engine 5.4.
 - Outils Visual Studio/Build Tools pour compiler le module C++.
 - Un catalogage de pièces (`DA_TileSet_Main`) déjà renseigné dans l’éditeur (Start, Boss, Corridors, etc.).
 
@@ -17,7 +17,7 @@ Projet Unreal Engine 5.4 illustrant un générateur de donjon procédural basé 
 
 ## Utilisation
 1. Ouvrir `TPDonjonProc.uproject` avec UE 5.4, générer les fichiers projet si demandé.
-2. Compiler (`Ctrl+Shift+B`) ou `Build.bat` pour intégrer les nouveaux modules WFC.
+2. Compiler (`Ctrl+Shift+B`) pour intégrer les nouveaux modules WFC.
 3. Vérifier que `DA_TileSet_Main` référence toutes les pièces et que les sockets North/East/South/West utilisent `Door` / `Wall` (bool `bIsDoor`).
 4. Placer l’acteur `BP_WFCDungeonGenerator` dans la carte :
    - assigne `TileSet = DA_TileSet_Main`,
